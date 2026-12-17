@@ -615,6 +615,10 @@ VAD:
     threshold_low: 0.3
     model_dir: models/snakers4_silero-vad
     min_silence_duration_ms: 200  # 如果说话停顿比较长，可以把这个值设置大一些
+  TenVAD:
+    type: ten_vad
+    threshold: 0.5
+    min_silence_duration_ms: 700
 
 LLM:
   # 所有openai类型均可以修改超参，以AliLLM为例
